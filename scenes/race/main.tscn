@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://cogvnb0wuwqk3"]
 
 [ext_resource type="PackedScene" uid="uid://cbx3hvxbx552g" path="res://scenes/ducks/duck.tscn" id="1_es8fh"]
+[ext_resource type="PackedScene" uid="uid://bp7ja7w52xxfw" path="res://scenes/river/current_zone.tscn" id="2_jeh1h"]
 
 [node name="Main" type="Node2D" unique_id=1957271818]
 
 [node name="Duck" parent="." unique_id=963767506 instance=ExtResource("1_es8fh")]
 position = Vector2(80, 180)
 scale = Vector2(4, 4)
+
+[node name="CurrentZone" parent="." unique_id=450301805 instance=ExtResource("2_jeh1h")]
