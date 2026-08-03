@@ -1,3 +1,9 @@
 [gd_scene format=3 uid="uid://cogvnb0wuwqk3"]
 
+[ext_resource type="PackedScene" uid="uid://cbx3hvxbx552g" path="res://scenes/ducks/duck.tscn" id="1_es8fh"]
+
 [node name="Main" type="Node2D" unique_id=1957271818]
+
+[node name="Duck" parent="." unique_id=963767506 instance=ExtResource("1_es8fh")]
+position = Vector2(80, 180)
+scale = Vector2(4, 4)

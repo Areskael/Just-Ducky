@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cbx3hvxbx552g"]
+
+[ext_resource type="Script" uid="uid://d04thma3xc3py" path="res://scenes/ducks/duck.gd" id="1_1jmxk"]
+[ext_resource type="Texture2D" uid="uid://dtnc3mytlfn57" path="res://assets/art/ducks/duck-base-right-v1.png" id="1_7vq6c"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4ya17"]
+radius = 11.0
+height = 28.0
+
+[node name="Duck" type="CharacterBody2D" unique_id=963767506]
+script = ExtResource("1_1jmxk")
+
+[node name="DuckSprite" type="Sprite2D" parent="." unique_id=269066279]
+texture = ExtResource("1_7vq6c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1730468210]
+position = Vector2(0, -2)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_4ya17")
