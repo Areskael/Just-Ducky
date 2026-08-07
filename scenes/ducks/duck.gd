@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-var forward_speed: float = 100.0
+var forward_speed: float = (randfn(100.0, 170.0))
 var drift_strength: float = 35.0
 var drift_speed: float = 2.0
 var drift_time: float = 0.0
