@@ -9,4 +9,17 @@
 position = Vector2(80, 180)
 scale = Vector2(4, 4)
 
-[node name="CurrentZone" parent="." unique_id=450301805 instance=ExtResource("2_jeh1h")]
+[node name="FastChannel" parent="." unique_id=450301805 instance=ExtResource("2_jeh1h")]
+position = Vector2(-15, 16)
+current_velocity = Vector2(140, 0)
+current_priority = 1
+
+[node name="SlowChannel" parent="." unique_id=2076843928 instance=ExtResource("2_jeh1h")]
+position = Vector2(-15, 253)
+current_velocity = Vector2(65, 0)
+current_priority = 1
+
+[node name="EddyChannel" parent="." unique_id=927339916 instance=ExtResource("2_jeh1h")]
+position = Vector2(-15, 135)
+current_velocity = Vector2(-20, 10)
+current_priority = 2

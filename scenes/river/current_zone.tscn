@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://bp7ja7w52xxfw"]
 
+[ext_resource type="Script" uid="uid://cycbcev78a6vx" path="res://scenes/river/current_zone.gd" id="1_puhpj"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nyj70"]
 size = Vector2(3450, 112)
 
 [node name="CurrentZone" type="Area2D" unique_id=450301805]
+script = ExtResource("1_puhpj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1426040582]
 position = Vector2(590, 46)
